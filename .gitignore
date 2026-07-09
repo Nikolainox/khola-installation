@@ -25,3 +25,5 @@ dist-ssr
 
 # local screenshots
 shots/
+
+.vercel
